@@ -1,0 +1,17 @@
+/* تمييز حالات الأوردرات داخل كروت الإدارة والمسوقين */
+.order-table tbody tr.order-card-row:has(.badge.shipped) {
+  border-color: rgba(49, 130, 206, .38);
+  border-right-color: #3182ce;
+  background: linear-gradient(135deg, rgba(66, 153, 225, .18), rgba(66, 153, 225, .07));
+}
+.order-table tbody tr.order-card-row:has(.badge.shipped) td {
+  background: transparent !important;
+}
+.order-table tbody tr.order-card-row:has(.badge.cancelled) {
+  border-color: rgba(245, 101, 101, .42);
+  border-right-color: #e05252;
+  background: linear-gradient(135deg, rgba(245, 101, 101, .20), rgba(245, 101, 101, .07));
+}
+.order-table tbody tr.order-card-row:has(.badge.cancelled) td {
+  background: transparent !important;
+}

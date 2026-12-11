@@ -1,0 +1,18 @@
+@media print {
+  body { background: #fff !important; }
+  #login-screen, #tracking-screen, .topbar, .sidebar, .sidebar-backdrop,
+  .notification-drawer, .toast, .loading-overlay, .modal-overlay,
+  .page-actions, button, .no-print { display: none !important; }
+  #app-screen { display: block !important; min-height: 0; }
+  .main-content { margin: 0 !important; padding: 18px !important; max-width: none !important; }
+  .main-content::before {
+    content: "";
+    display: block;
+    height: 72px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #1e3a5f;
+    background: url('../assets/hamza-store-logo.jpeg') center/contain no-repeat;
+  }
+  .card { box-shadow: none !important; break-inside: avoid; }
+  .table-wrap { overflow: visible !important; }
+}

@@ -1,0 +1,64 @@
+.tracking-screen { min-height: 100vh; background: linear-gradient(180deg, #f7fbff, #fff); color: #20344d; }
+.tracking-shell { min-height: 100vh; display: grid; place-items: center; padding: 28px 16px; }
+.tracking-card { width: min(620px, 100%); background: #fff; border: 1px solid #e2e8f0; border-radius: 22px; padding: 26px; box-shadow: 0 18px 50px rgba(30,58,95,.10); }
+.tracking-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.tracking-brand img { width: 58px; height: 58px; border-radius: 15px; object-fit: cover; border: 2px solid #f5a623; }
+.tracking-brand strong, .tracking-brand small { display: block; }
+.tracking-brand strong { color: #1e3a5f; font-size: 19px; }
+.tracking-brand small { color: #718096; font-size: 11px; margin-top: 3px; }
+.tracking-title { margin: 0; color: #1e3a5f; font-size: 26px; }
+.tracking-subtitle { color: #718096; font-size: 13px; margin: 7px 0 20px; }
+.tracking-form { display: flex; gap: 9px; }
+.tracking-form input { flex: 1; min-width: 0; border: 1px solid #dfe7ef; border-radius: 10px; padding: 12px 13px; font: inherit; outline: 0; direction: ltr; text-align: left; }
+.tracking-form input:focus { border-color: #1e3a5f; box-shadow: 0 0 0 3px rgba(30,58,95,.08); }
+.tracking-form button { border: 0; border-radius: 10px; padding: 0 18px; background: #1e3a5f; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.tracking-error { color: #c53030; background: #fff5f5; border-radius: 9px; padding: 10px; margin-top: 13px; font-size: 12px; }
+.tracking-result { margin-top: 22px; border-top: 1px solid #edf1f5; padding-top: 22px; }
+.tracking-result-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tracking-result-head h2 { margin: 0; color: #1e3a5f; font-size: 19px; }
+.tracking-number { color: #a36e13; font-size: 12px; direction: ltr; }
+.tracking-customer { margin-top: 15px; padding: 12px; border-radius: 10px; background: #eef5fb; }
+.tracking-customer small, .tracking-customer strong { display: block; }
+.tracking-customer small { color: #718096; font-size: 10px; }
+.tracking-customer strong { color: #1e3a5f; font-size: 16px; margin-top: 4px; }
+.tracking-status { margin: 17px 0; padding: 15px; border-radius: 12px; background: #f7fafc; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tracking-status strong { color: #1e3a5f; font-size: 20px; }
+.tracking-status span { color: #718096; font-size: 11px; }
+.tracking-timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin: 20px 0; }
+.tracking-step { text-align: center; color: #a0aec0; font-size: 10px; }
+.tracking-step::before { content: ""; display: block; height: 7px; border-radius: 99px; background: #e2e8f0; margin-bottom: 7px; }
+.tracking-step.active { color: #1e3a5f; font-weight: 700; }
+.tracking-step.active::before { background: #f5a623; }
+.tracking-order-items { margin: 18px 0 12px; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; }
+.tracking-order-items h3 { margin: 0; padding: 10px 12px; background: #f7fafc; color: #1e3a5f; font-size: 12px; }
+.tracking-order-items div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; border-top: 1px solid #edf1f5; font-size: 12px; }
+.tracking-order-items b { color: #1e3a5f; }
+.tracking-total { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 12px 0 18px; padding: 13px; border-radius: 10px; background: #fff5df; border: 1px solid rgba(245,166,35,.35); color: #8b651d; font-size: 12px; }
+.tracking-total strong { color: #1e3a5f; font-size: 18px; }
+.tracking-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.tracking-meta div { background: #f7fafc; border-radius: 9px; padding: 10px; }
+.tracking-meta small, .tracking-meta b { display: block; }
+.tracking-meta small { color: #718096; font-size: 10px; }
+.tracking-meta b { color: #1e3a5f; font-size: 12px; margin-top: 3px; }
+.tracking-actions { display: flex; justify-content: center; margin-top: 20px; }
+.tracking-actions a { color: #1e3a5f; font-size: 12px; }
+.catalog-success-actions { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 8px 0 14px; }
+.catalog-track-link { background: #eef5fb; color: #1e3a5f; border-radius: 999px; padding: 9px 12px; font-size: 11px; font-weight: 800; white-space: nowrap; text-decoration: none; }
+.catalog-track-link:hover { background: #e2edf7; }
+.catalog-tracking { display: grid; grid-template-columns: 1fr minmax(300px, 1fr); gap: 18px; align-items: center; margin: 0 0 28px; padding: 20px; border-color: rgba(30,58,95,.10); }
+.catalog-tracking-copy h2 { margin: 7px 0 4px; color: #1e3a5f; font-size: 20px; }
+.catalog-tracking-copy p { margin: 0; color: #718096; font-size: 11px; }
+.catalog-tracking-form { display: flex; gap: 8px; }
+.catalog-tracking-form input { flex: 1; min-width: 0; height: 40px; border: 1px solid #dfe7ef; border-radius: 8px; padding: 0 11px; direction: ltr; text-align: left; outline: 0; font: inherit; font-size: 12px; }
+.catalog-tracking-form input:focus { border-color: #1e3a5f; box-shadow: 0 0 0 3px rgba(30,58,95,.08); }
+.catalog-tracking-error { grid-column: 1/-1; padding: 10px 12px; border-radius: 8px; background: #fff5f5; color: #c53030; font-size: 11px; }
+.catalog-tracking-result { grid-column: 1/-1; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; padding-top: 14px; border-top: 1px solid #edf1f5; }
+.catalog-tracking-result small, .catalog-tracking-result b, .catalog-tracking-result strong { display: block; }
+.catalog-tracking-result small { color: #718096; font-size: 10px; }
+.catalog-tracking-result b, .catalog-tracking-result strong { color: #1e3a5f; font-size: 13px; margin-top: 3px; }
+.catalog-tracking-items { display: grid; gap: 5px; min-width: 220px; padding: 9px 11px; border-radius: 8px; background: #f7fafc; }
+.catalog-tracking-items small { color: #718096; font-size: 10px; }
+.catalog-tracking-items span { color: #1e3a5f; font-size: 11px; }
+@media(max-width:800px) { .catalog-track-link { padding: 8px 9px; font-size: 10px; } .catalog-tracking { grid-template-columns: 1fr; } }
+@media(max-width:480px) { .catalog-header-actions { flex-wrap: wrap; justify-content: flex-end; } .catalog-tracking-form { display: grid; } .catalog-tracking-form button { width: 100%; } .catalog-tracking-result { display: grid; gap: 10px; } }
+@media(max-width:560px) { .tracking-card { padding: 20px 15px; border-radius: 16px; } .tracking-form { display: grid; } .tracking-form button { padding: 11px; } .tracking-status { display: grid; } .tracking-meta { grid-template-columns: 1fr; } }

@@ -1,0 +1,23 @@
+/* عرض الأوردرات ككروت صغيرة بدل الصفوف العريضة */
+.order-table-wrap{overflow:visible;border:0;background:transparent}
+.order-table{min-width:0!important;border-collapse:separate;border-spacing:0 10px}
+.order-table thead{display:none}
+.order-table tbody{display:grid;gap:10px}
+.order-table tbody tr.order-card-row{display:grid;grid-template-columns:34px .75fr 1.35fr 1.8fr .55fr .85fr .85fr .85fr 1fr 1.2fr 1fr 1.2fr;align-items:center;min-width:0;background:var(--card);border:1px solid var(--border);border-right:3px solid transparent;border-radius:14px;box-shadow:0 5px 16px rgba(30,58,95,.07);overflow:hidden;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.order-table tbody tr.order-card-row:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(30,58,95,.12);border-color:rgba(66,153,225,.45)}
+.order-table tbody tr.order-card-row.order-completed{border-color:rgba(72,187,120,.42);border-right-color:#2f9e62;background:linear-gradient(135deg,rgba(72,187,120,.19),rgba(72,187,120,.08))}
+.order-table tbody tr.order-card-row.order-completed td{background:transparent!important}
+.order-table tbody tr.order-card-row:has(.badge.returned){border-color:rgba(245,101,101,.38);border-right-color:#e05252;background:linear-gradient(135deg,rgba(245,101,101,.16),rgba(245,101,101,.06))}
+.order-table tbody tr.order-card-row:has(.badge.returned) td{background:transparent!important}
+.order-table tbody tr.order-card-row td{padding:11px 8px;border:0;min-width:0;font-size:11px;line-height:1.45;vertical-align:middle;overflow:hidden}
+.order-table tbody tr.order-card-row td:not(.order-card-actions){white-space:normal}
+.order-table .order-card-select{display:grid;place-items:center;padding-inline:5px!important}
+.order-table .order-card-product{font-weight:700;color:var(--text);line-height:1.55;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;text-overflow:ellipsis}
+.order-table .order-card-actions{grid-column:1/-1;border-top:1px solid var(--border)!important;padding:8px 10px!important;background:linear-gradient(90deg,rgba(66,153,225,.035),rgba(245,166,35,.045))}
+.order-table .order-card-actions .actions{align-items:center;gap:5px}
+.order-table .order-card-actions .action-btn{padding:5px 8px;font-size:10px}
+.order-table tbody tr.order-card-row td small{font-size:9px;line-height:1.5}
+.order-table .badge,.order-table .confirmation-badge{font-size:9px;padding:3px 6px}
+.order-table tbody tr:not(.order-card-row) td{border:0}
+@media(max-width:1050px) and (min-width:761px){.order-table tbody tr.order-card-row{grid-template-columns:34px repeat(5,minmax(0,1fr))}.order-table tbody tr.order-card-row .order-card-product{grid-column:span 2}.order-table tbody tr.order-card-row td{padding:9px 7px}.order-table .order-card-actions{grid-column:1/-1}}
+@media(max-width:760px){.order-table{border-spacing:0 8px}.order-table tbody{gap:8px}.order-table tbody tr.order-card-row{grid-template-columns:repeat(2,minmax(0,1fr));padding:3px 4px;border-radius:12px}.order-table tbody tr.order-card-row td{display:grid;align-content:center;gap:2px;padding:8px 9px;border-bottom:1px dashed var(--border);font-size:11px;overflow:visible}.order-table tbody tr.order-card-row td::before{content:attr(data-label);color:var(--muted);font-size:9px;font-weight:700}.order-table tbody tr.order-card-row .order-card-select{grid-column:1/-1;display:flex;justify-content:flex-start;gap:7px;border-bottom:1px solid var(--border);padding:7px 9px!important}.order-table tbody tr.order-card-row .order-card-select::before{content:'تحديد الأوردر';font-size:9px}.order-table tbody tr.order-card-row .order-card-product{grid-column:1/-1}.order-table tbody tr.order-card-row .order-card-actions{grid-column:1/-1;display:block;border-bottom:0!important;padding:8px 6px!important}.order-table .order-card-actions::before{display:none}.order-table .order-card-actions .actions{justify-content:flex-start}.order-table .order-card-actions .action-btn{flex:1 1 auto;min-width:92px;padding:6px 7px}.order-table .badge,.order-table .confirmation-badge{width:max-content}.order-table tbody tr.order-card-row td:nth-last-child(2){border-bottom:0}}
